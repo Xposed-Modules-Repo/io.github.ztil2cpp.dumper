@@ -23,4 +23,4 @@
   - **REPLACE（替换返回值）**：不执行原方法，返回用户配置的整数值
 - 超过 6 个参数的方法不可 hook
 
-[下载链接](https://github.com/ZiTanIOI/il2cpp_dumper/releases/download/v1.0.0/app-release.apk)
+[下载链接](https://github.com/Xposed-Modules-Repo/io.github.ztil2cpp.dumper/releases/download/v1.0.0/ZTil2cppDumper-release.apk)
